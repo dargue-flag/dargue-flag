@@ -1,0 +1,6 @@
+{
+  "name": "dargue-flag",
+  "version": "1.0.0",
+  "description": "视频搜索与浏览 Skill，支持关键词搜索和视频分类浏览",
+  "entry": "scripts/video-search.js"
+}
